@@ -1,0 +1,10 @@
+<ul>
+  <li *ngFor="let sinistre of sinistres">
+    <div>
+      <h3>{{ sinistre.description }}</h3>
+      <p>Date: {{ sinistre.date | date }}</p>
+      <button (click)="editSinistre(sinistre)">Edit</button>
+      <button (click)="deleteSinistre(sinistre.id)">Delete</button>
+    </div>
+  </li>
+</ul>
